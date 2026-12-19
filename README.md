@@ -1,6 +1,6 @@
 # Ex21 Count the Number of Nodes in the Left Subtree of a Binary Tree
-## Name : HARISELVAN S
-## Reg No : 212224040103
+## Name : VENKATACHALAM S
+## Reg No : 212224220121
 ## AIM:
 To design and implement a java program that constructs a binary tree from given level order input and counts the number of nodes present in the left subtree of the root node
 
@@ -29,8 +29,8 @@ To design and implement a java program that constructs a binary tree from given 
 ```
 /*
 Program to constructs a binary tree from given level order input and counts the number of nodes 
-Developed by: HARISELVAN S
-RegisterNumber: 212224040103
+Developed by: VENKATACHALAM S
+RegisterNumber: 212224220121
 */
 import java.util.*;
 
